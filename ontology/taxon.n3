@@ -1,0 +1,20 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/trichonephila-edulis> a eco:ArthropodSpecimen ;
+    dct:title "Trichonephila edulis (Australian Golden Orb-weaver)" ;
+    dwc:scientificName "Trichonephila edulis" ;
+    dwc:vernacularName "Australian golden orb-weaver" ;
+    dwc:order "Araneae" ;
+    dwc:family "Araneidae" ;
+    eco:bodyPlan "arachnid" ;
+    eco:bodyLengthM "0.02"^^xsd:decimal ;
+    eco:spanM "0.08"^^xsd:decimal ;
+    eco:adultMassKg "0.001"^^xsd:decimal ;
+    eco:groundContact "tarsus_or_dactyl_y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/trichonephila-edulis#socket_tarsus_contact> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/trichonephila-edulis#socket_gaze> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/trichonephila-edulis#socket_display> .
