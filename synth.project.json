@@ -3,7 +3,7 @@
   "name": "trichonephila-edulis",
   "domain": "biosphere",
   "work_packet": "TW-18",
-  "entity_iri": "https://ecopunk.org/entity/taxa/trichonephila-edulis",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/taxa/trichonephila-edulis",
   "entry_source": "source/trichonephila-edulis.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",

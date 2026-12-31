@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/trichonephila-edulis"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/trichonephila-edulis"
 "@type": "HypermediaAssetManifest"
 name: "trichonephila-edulis"
 slug: "trichonephila-edulis"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:234e1b1524b29029f8678af2db6e7fc85bf0e1bd8ca90dc9de98600486af1a85"
   pre_upgrade_sha256: "234e1b1524b29029f8678af2db6e7fc85bf0e1bd8ca90dc9de98600486af1a85"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0352, 0.0005, -0.017]
+  aabb_max_m: [0.0352, 0.0222, 0.0177]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

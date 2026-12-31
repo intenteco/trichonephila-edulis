@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/trichonephila-edulis",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/trichonephila-edulis",
   "slug": "trichonephila-edulis",
   "title": "Trichonephila edulis (Australian Golden Orb-weaver)",
   "source_repo": "eco-intent",
