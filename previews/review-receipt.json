@@ -19,7 +19,7 @@
       0.011349999345839024,
       0.00034999940544366837
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 1,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 9184,
     "vertex_count": 4674,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 149440,
-    "path": "\\/?/<workspace>/eco-intent\\trichonephila-edulis/dist\\trichonephila-edulis.10d",
-    "sha256": "b161f10d591692cb42ddcc04ff9ab1d596746c658ad53435f787f91baad86276"
+    "bytes": 1388224,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\trichonephila-edulis\\subd\\export\\trichonephila-edulis-pbr.10d",
+    "sha256": "aa4aaf0ea127c9b4b9e55108d0f5076c8050aef931e1083266fcdfeeed70f6f2"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 152860,
+      "bytes": 4847838,
       "camera_distance_applied": 0.11490745842456818,
       "camera_distance_requested": 0.11490745842456818,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "9f68a16387426a6706656d79d1aea22da5d96c7d09b6fd4f1e3349b490974bcb",
+      "sha256": "402cca844f56d0365c2bfdcff7ebe27b7b203c0a4950c343c1a59fffbf9eb5c3",
       "width": 2048
     },
     {
-      "bytes": 149743,
+      "bytes": 4806148,
       "camera_distance_applied": 0.11490745842456818,
       "camera_distance_requested": 0.11490745842456818,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "5db7f982db3a458dbf059b486ac58cbc2c61264eb328037601119ff468aba435",
+      "sha256": "f98d4610db7f34587cf7c34c7cc107b0eb796e5d5760cb6cc73ac6c14f245800",
       "width": 2048
     },
     {
-      "bytes": 160637,
+      "bytes": 4834432,
       "camera_distance_applied": 0.11490745842456818,
       "camera_distance_requested": 0.11490745842456818,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "49e906da5f0314c557eca509da4014c8ebc26b7f3253b410b92949efe9da81a5",
+      "sha256": "bb8cbba5da183f6e5ddfc6b10526607b3b3401a5d39ee0e589f45e7b4cf43c03",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-18",
-  "slug": "trichonephila-edulis",
-  "inspected_by_generator": false
+  ]
 }
