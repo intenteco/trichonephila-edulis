@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1564160,
-    "path": "\\\\?\\C:\\github\\eco-intent\\trichonephila-edulis\\dist\\trichonephila-edulis-pbr.10d",
+    "path": "trichonephila-edulis/dist/trichonephila-edulis-pbr.10d",
     "sha256": "40c9652b57d114cccb8d103d0cc80c1b5f3d52599e50c46f584372c6c23940de"
   },
   "textures": {
     "asset_key": "outputs/trichonephila-edulis-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\trichonephila-edulis\\dist\\trichonephila-edulis.hmc",
+    "hmc_path": "trichonephila-edulis/dist/trichonephila-edulis.hmc",
     "hmc_sha256": "b212b91b14a3077734109b2236ad377796aa2f457eb130200d56f78ba5698d66",
     "requested": 2,
     "resident": 2
