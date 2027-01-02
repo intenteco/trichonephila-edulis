@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "absent-renderer-derived",
     "requested_camera_distance": 3.4252638816833496,
     "screen_space_ao_available": true,
@@ -61,20 +61,20 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1564160,
-    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_trichonephila-edulis_5z5mlxil\\trichonephila-edulis-pbr.10d",
+    "path": "\\\\?\\C:\\github\\eco-intent\\trichonephila-edulis\\dist\\trichonephila-edulis-pbr.10d",
     "sha256": "40c9652b57d114cccb8d103d0cc80c1b5f3d52599e50c46f584372c6c23940de"
   },
   "textures": {
     "asset_key": "outputs/trichonephila-edulis-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_trichonephila-edulis_5z5mlxil\\stage\\trichonephila-edulis.hmc",
+    "hmc_path": "C:\\github\\eco-intent\\trichonephila-edulis\\dist\\trichonephila-edulis.hmc",
     "hmc_sha256": "b212b91b14a3077734109b2236ad377796aa2f457eb130200d56f78ba5698d66",
     "requested": 2,
     "resident": 2
   },
   "views": [
     {
-      "bytes": 4777491,
+      "bytes": 684838,
       "camera_distance_applied": 3.4252638816833496,
       "camera_distance_requested": 3.4252638816833496,
       "camera_pitch": 0.2800000011920929,
@@ -85,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "0082e9dd05fd093aa24575e6fb871f2a0fec6c7812010d6a69d36b4af48fdbc8",
-      "width": 2048
+      "height": 768,
+      "sha256": "98bafeface2eb0b231daf77e4a29f14af5664d8a92d19530bbebf45ae776188e",
+      "width": 768
     },
     {
-      "bytes": 4779383,
+      "bytes": 685212,
       "camera_distance_applied": 3.4252638816833496,
       "camera_distance_requested": 3.4252638816833496,
       "camera_pitch": 0.11999999731779099,
@@ -101,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "9ffb38b096e9c0d8d86d0a3d2ddfc5c05ea2a45039c1b4ad8a5006e13e432151",
-      "width": 2048
+      "height": 768,
+      "sha256": "5efefe68e379d77e53aad5012b1fc801e9f1ec0be6c3a954fab4f74523e2ea8d",
+      "width": 768
     },
     {
-      "bytes": 4729124,
+      "bytes": 671424,
       "camera_distance_applied": 3.4252638816833496,
       "camera_distance_requested": 3.4252638816833496,
       "camera_pitch": 0.11999999731779099,
@@ -117,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "ef5605cc6c6aac3ba84ae010e5ab319317db7fbba48258c9424b3757c93b5127",
-      "width": 2048
+      "height": 768,
+      "sha256": "2d3dd025afa69e5553b05c6c1fb70e3199bb302140f63a51940cdd04b8bb0091",
+      "width": 768
     }
   ]
 }
